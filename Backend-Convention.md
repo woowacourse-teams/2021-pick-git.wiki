@@ -14,3 +14,10 @@
 * [7 Popular Unit Test Naming Conventions](https://dzone.com/articles/7-popular-unit-test-naming)을 준수합니다.
   * ``MethodName_StateUnderTest_ExpectedBehavior`` 방식을 사용합니다.
 * Test Method의 ``@DisplayName``은 동사형으로 작성하되, 너무 길어지지 않도록 주의합니다.
+* 신규 기능을 구현하는 경우 아래 항목에서 해당되는 테스트들을 모두 작성해야 합니다.
+  * Unit Test
+  * Slice Test (Repository)
+  * Slice Test (Service)
+  * Slice Test (Controller)
+  * Integration Test (Service - Repository)
+  * Acceptance Test
