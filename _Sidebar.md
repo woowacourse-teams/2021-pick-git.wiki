@@ -1,14 +1,18 @@
 #### 깃-들다 (pick-git)
 
-Home
+[Home](https://github.com/woowacourse-teams/2021-pick-git/wiki)
 
 ---
 
 #### 기획서
 
+* [기획서](https://github.com/woowacourse-teams/2021-pick-git/wiki/%EA%B9%83-%EB%93%A4%EB%8B%A4-(Pick-Git)-%EA%B8%B0%ED%9A%8D%EC%84%9C)
+
 ---
 
 #### 팀 문화
+
+* [팀 문화](https://github.com/woowacourse-teams/2021-pick-git/wiki/%EA%B9%83-%EB%93%A4%EB%8B%A4-(Pick-Git)-%ED%8C%80-%EB%AC%B8%ED%99%94)
 
 ---
 
