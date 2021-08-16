@@ -73,6 +73,11 @@
 * TLS
 * Docker
 
+### 4.9. ETC
+
+* OAuth2 & JWT
+* Submoudle
+
 ### 4.8. 추후 도입 예정
  
 * QueryDSL
