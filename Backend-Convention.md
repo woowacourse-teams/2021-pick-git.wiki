@@ -27,3 +27,16 @@
 ## 3. Web Layered Architecture
 
 * ``Presentation - Application - Domain - Infrastructure``의 웹 계층을 준수합니다.
+
+<br>
+
+## 4. Tech Stack
+
+* Java11
+* Spring Boot
+* Spring Data JPA
+* MariaDB
+* 추후 도입 예정
+  * QueryDSL
+  * Multi-Module
+  * Web Socket
