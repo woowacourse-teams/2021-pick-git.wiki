@@ -1,6 +1,16 @@
-## 1. Code Convention
+## 1. Overall Code Convention
 
 * [IntelliJ Java Google Style](https://github.com/google/styleguide/blob/gh-pages/intellij-java-google-style.xml)을 준수합니다.
+  * ``Preferences - Editor - Code Style - Java - Scheme Import - Google Style IDE``
+  * ``Tab and Indents``에서 Indent 및 Tab Size를 4로 변경합니다.
 * [New Line 자동 추가 및 Import 최적화 설정](https://xlffm3.github.io/ide/intellij_save_actions/)을 참고해주세요.
   * POSIX 표준 준수를 위해 코드 파일 끝에 New Line을 추가합니다.
   * 사용하지 않는 Import 구문은 삭제합니다.
+
+<br>
+
+## 2. Test Code Convention
+
+* [7 Popular Unit Test Naming Conventions](https://dzone.com/articles/7-popular-unit-test-naming)을 준수합니다.
+  * ``MethodName_StateUnderTest_ExpectedBehavior`` 방식을 사용합니다.
+* Test Method의 ``@DisplayName``은 동사형으로 작성하되, 너무 길어지지 않도록 주의합니다.
