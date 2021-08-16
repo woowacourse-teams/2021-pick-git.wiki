@@ -1,6 +1,6 @@
 ### 깃-들다 (pick-git)
 
-[Home](https://github.com/woowacourse-teams/2021-pick-git/wiki)
+* [Home](https://github.com/woowacourse-teams/2021-pick-git/wiki)
 
 ---
 
