@@ -18,6 +18,12 @@
 
 ### 팀 규칙
 
+* [Branch Strategy](https://github.com/woowacourse-teams/2021-pick-git/wiki/Branch-Strategy)
+* [Commit Convention](https://github.com/woowacourse-teams/2021-pick-git/wiki/Commit-Convention)
+* [PR Convention](https://github.com/woowacourse-teams/2021-pick-git/wiki/PR-Convention)
+* [Front-End Convention](https://github.com/woowacourse-teams/2021-pick-git/wiki/Frontend-Convention)
+* [Back-End Convention](https://github.com/woowacourse-teams/2021-pick-git/wiki/Backend-Convention)
+
 ---
 
 ### 팀코톡
