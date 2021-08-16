@@ -22,3 +22,10 @@
   * Linked issues
 * 제목은 관련 이슈 번호를 명시하며, 명사형으로 작성합니다.
   * EX) ``[#13] README 기술 스택 및 서비스 설명을 추가``
+
+<br>
+
+## 3. Milestone & Projects
+
+* Agile 개발 문화를 위해 스프린트 Milestone을 적극 활용하여 개발 진척 사항을 주기적으로 확인합니다.
+* Projects Kanban Board를 활용하여 팀원들의 업무 진척 상황을 공유합니다.
