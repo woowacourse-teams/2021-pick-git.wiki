@@ -32,11 +32,49 @@
 
 ## 4. Tech Stack
 
-* Java11
+### 4.1. Language
+
+* Java 11
+
+### 4.2. Framework
+
 * Spring Boot
 * Spring Data JPA
-* MariaDB
-* 추후 도입 예정
-  * QueryDSL
-  * Multi-Module
-  * Web Socket
+
+### 4.3. Documentation
+
+* Spring REST Docs
+* SonarQube
+
+### 4.4. Logging
+
+* Logback
+* AWS CloudWatch
+
+### 4.5. Test
+
+* JUnit (feat. AssertJ)
+
+### 4.6. Database
+
+* MariaDB (Prod, Dev, Local)
+* H2 (Test)
+
+### 4.7. Build
+
+* Jenkins
+
+### 4.8. Deployment
+
+* AWS EC2
+* AWS S3
+* AWS CloudFront
+* Nginx (Reverse Proxy)
+* TLS
+* Docker
+
+### 4.8. 추후 도입 예정
+ 
+* QueryDSL
+* Multi-Module
+* Web Socket
