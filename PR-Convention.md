@@ -22,6 +22,7 @@
   * Linked issues
 * 제목은 관련 이슈 번호를 명시하며, 명사형으로 작성합니다.
   * EX) ``[#13] README 기술 스택 및 서비스 설명을 추가``
+* PR이 Merge되면 관련 Issue는 자동으로 Closed되며, 해당 Branch 또한 자동으로 삭제됩니다.
 
 <br>
 
