@@ -7,6 +7,8 @@
   🖋 깃-들다 (pick-git)
 </p>
 
+> 프로젝트 관련 세부 사항은 사이드바에서 확인하실 수 있습니다.
+
 <br/>
 
 ## 깃-들다 (pick-git)
@@ -34,3 +36,10 @@
 <p align="center">
   <img src="https://user-images.githubusercontent.com/50176238/129133023-8492948f-01e4-45b7-91c4-fd556d3dc326.png" alt="pick-git-cultures" width="520" height="360">
 </p>
+
+<br/>
+
+## Projects
+
+* [Projects Dashboard](https://github.com/woowacourse-teams/2021-pick-git/projects?query=is%3Aclosed)
+* [Milestones Dashboard](https://github.com/woowacourse-teams/2021-pick-git/milestones?state=closed)
