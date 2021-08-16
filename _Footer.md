@@ -1,1 +1,1 @@
-Copyright © 2021 WoowaCourse Project Team Pick-Git
+**Copyright © 2021 WoowaCourse Project Team Pick-Git**
