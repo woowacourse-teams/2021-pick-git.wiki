@@ -34,7 +34,7 @@
 
 ### Documents
 
-* [Spirng REST Docs](https://api.pick-git.com/docs/index.html)
+* [Spring REST Docs](https://api.pick-git.com/docs/index.html)
 
 ---
 
