@@ -76,9 +76,9 @@
 ### 4.9. ETC
 
 * OAuth2 & JWT
-* Submoudle
+* Sub-Module
 
-### 4.8. 추후 도입 예정
+### 4.10. 추후 도입 예정
  
 * QueryDSL
 * Multi-Module
