@@ -10,14 +10,9 @@
 
 ---
 
-### 팀 문화
-
-* [팀 문화](https://github.com/woowacourse-teams/2021-pick-git/wiki/%EA%B9%83-%EB%93%A4%EB%8B%A4-(Pick-Git)-%ED%8C%80-%EB%AC%B8%ED%99%94)
-
----
-
 ### 팀 규칙
 
+* [팀 문화](https://github.com/woowacourse-teams/2021-pick-git/wiki/%EA%B9%83-%EB%93%A4%EB%8B%A4-(Pick-Git)-%ED%8C%80-%EB%AC%B8%ED%99%94)
 * [Branch Strategy](https://github.com/woowacourse-teams/2021-pick-git/wiki/Branch-Strategy)
 * [PR Convention](https://github.com/woowacourse-teams/2021-pick-git/wiki/PR-Convention)
 * [Commit Convention](https://github.com/woowacourse-teams/2021-pick-git/wiki/Commit-Convention)
