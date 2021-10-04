@@ -10,6 +10,18 @@
 
 ---
 
+### FE 중점 사항
+
+* [FE 중점 사항]()
+
+---
+
+### BE 중점 사항
+
+* [BE 중점 사항]()
+
+---
+
 ### 팀 규칙
 
 * [팀 문화](https://github.com/woowacourse-teams/2021-pick-git/wiki/%EA%B9%83-%EB%93%A4%EB%8B%A4-(Pick-Git)-%ED%8C%80-%EB%AC%B8%ED%99%94)
