@@ -12,7 +12,7 @@
 
 ### FE 중점 사항
 
-* [FE 중점 사항]()
+* [FE 중점 사항](https://github.com/woowacourse-teams/2021-pick-git/wiki/FE-%EC%A4%91%EC%A0%90-%EC%82%AC%ED%95%AD)
 
 ---
 
