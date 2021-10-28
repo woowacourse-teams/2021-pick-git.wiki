@@ -33,11 +33,6 @@
 ### 기술 문서
 
 * [Tech Blog](http://tech.pick-git.com/)
-
----
-
-### Documents
-
 * [Spring REST Docs](https://api.pick-git.com/docs/index.html)
 
 ---
