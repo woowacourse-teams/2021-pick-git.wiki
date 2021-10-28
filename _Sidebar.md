@@ -12,19 +12,19 @@
 
 ### 프로젝트 중점 사항
 
-* [FE 중점 사항](https://github.com/woowacourse-teams/2021-pick-git/wiki/FE-%EC%A4%91%EC%A0%90-%EC%82%AC%ED%95%AD)
-* [BE 중점 사항](https://github.com/woowacourse-teams/2021-pick-git/wiki/BE-%EC%A4%91%EC%A0%90-%EC%82%AC%ED%95%AD)
+* [Frontend 중점 사항](https://github.com/woowacourse-teams/2021-pick-git/wiki/FE-%EC%A4%91%EC%A0%90-%EC%82%AC%ED%95%AD)
+* [Backend 중점 사항](https://github.com/woowacourse-teams/2021-pick-git/wiki/BE-%EC%A4%91%EC%A0%90-%EC%82%AC%ED%95%AD)
 
 ---
 
 ### 팀 규칙
 
-* [팀 문화](https://github.com/woowacourse-teams/2021-pick-git/wiki/%EA%B9%83-%EB%93%A4%EB%8B%A4-(Pick-Git)-%ED%8C%80-%EB%AC%B8%ED%99%94)
+* [Team Culture](https://github.com/woowacourse-teams/2021-pick-git/wiki/%EA%B9%83-%EB%93%A4%EB%8B%A4-(Pick-Git)-%ED%8C%80-%EB%AC%B8%ED%99%94)
 * [Branch Strategy](https://github.com/woowacourse-teams/2021-pick-git/wiki/Branch-Strategy)
 * [PR Convention](https://github.com/woowacourse-teams/2021-pick-git/wiki/PR-Convention)
 * [Commit Convention](https://github.com/woowacourse-teams/2021-pick-git/wiki/Commit-Convention)
-* [Front-End Convention](https://github.com/woowacourse-teams/2021-pick-git/wiki/Frontend-Convention)
-* [Back-End Convention](https://github.com/woowacourse-teams/2021-pick-git/wiki/Backend-Convention)
+* [Frontend Convention](https://github.com/woowacourse-teams/2021-pick-git/wiki/Frontend-Convention)
+* [Backend Convention](https://github.com/woowacourse-teams/2021-pick-git/wiki/Backend-Convention)
 
 ---
 
