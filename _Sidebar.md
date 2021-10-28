@@ -1,5 +1,7 @@
 ### 💻 깃-들다 (PickGit)
 
+<br/>
+
 * [Home](https://github.com/woowacourse-teams/2021-pick-git/wiki)
 
 ---
@@ -30,7 +32,7 @@
 
 ### 기술 문서
 
-* 지속적인 추가 요망
+* [Tech Blog](http://tech.pick-git.com/)
 
 ---
 
