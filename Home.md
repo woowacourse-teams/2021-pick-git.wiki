@@ -11,12 +11,12 @@
 
 ## 프로젝트 중점 사항
 
-* [FE 중점 사항](https://github.com/woowacourse-teams/2021-pick-git/wiki/FE-%EC%A4%91%EC%A0%90-%EC%82%AC%ED%95%AD)
-* [BE 중점 사항](https://github.com/woowacourse-teams/2021-pick-git/wiki/BE-%EC%A4%91%EC%A0%90-%EC%82%AC%ED%95%AD)
+* [Frontend Part](https://github.com/woowacourse-teams/2021-pick-git/wiki/FE-%EC%A4%91%EC%A0%90-%EC%82%AC%ED%95%AD)
+* [Backend Part](https://github.com/woowacourse-teams/2021-pick-git/wiki/BE-%EC%A4%91%EC%A0%90-%EC%82%AC%ED%95%AD)
 
 <br>
 
-## Projects
+## 진행 내용
 
 * [Projects Dashboard](https://github.com/woowacourse-teams/2021-pick-git/projects?query=is%3Aclosed)
 * [Milestones Dashboard](https://github.com/woowacourse-teams/2021-pick-git/milestones?state=closed)
