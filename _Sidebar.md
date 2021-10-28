@@ -1,4 +1,4 @@
-### 깃-들다 (pick-git)
+### 💻 깃-들다 (PickGit)
 
 * [Home](https://github.com/woowacourse-teams/2021-pick-git/wiki)
 
@@ -6,14 +6,14 @@
 
 ### 기획서
 
-* [기획서](https://github.com/woowacourse-teams/2021-pick-git/wiki/%EA%B9%83-%EB%93%A4%EB%8B%A4-(Pick-Git)-%EA%B8%B0%ED%9A%8D%EC%84%9C)
+* [Proposal](https://github.com/woowacourse-teams/2021-pick-git/wiki/%EA%B9%83-%EB%93%A4%EB%8B%A4-(Pick-Git)-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
 ---
 
 ### 프로젝트 중점 사항
 
-* [Frontend 중점 사항](https://github.com/woowacourse-teams/2021-pick-git/wiki/FE-%EC%A4%91%EC%A0%90-%EC%82%AC%ED%95%AD)
-* [Backend 중점 사항](https://github.com/woowacourse-teams/2021-pick-git/wiki/BE-%EC%A4%91%EC%A0%90-%EC%82%AC%ED%95%AD)
+* [Frontend Part](https://github.com/woowacourse-teams/2021-pick-git/wiki/FE-%EC%A4%91%EC%A0%90-%EC%82%AC%ED%95%AD)
+* [Backend Part](https://github.com/woowacourse-teams/2021-pick-git/wiki/BE-%EC%A4%91%EC%A0%90-%EC%82%AC%ED%95%AD)
 
 ---
 
@@ -42,14 +42,14 @@
 
 ### 회의록
 
-* [2021-08-16 회의록](https://github.com/woowacourse-teams/2021-pick-git/wiki/2021-08-16-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-* [2021-08-03 회의록](https://github.com/woowacourse-teams/2021-pick-git/wiki/2021-08-03-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-* [2021-07-29 회의록](https://github.com/woowacourse-teams/2021-pick-git/wiki/2021-07-29-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-* [2021-07-25 회의록](https://github.com/woowacourse-teams/2021-pick-git/wiki/2021-07-25-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-* [2021-07-20 회의록](https://github.com/woowacourse-teams/2021-pick-git/wiki/2021-07-20-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-* [2021-07-19 회의록](https://github.com/woowacourse-teams/2021-pick-git/wiki/2021-07-19-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-* [2021-07-12 회의록](https://github.com/woowacourse-teams/2021-pick-git/wiki/2021-07-12-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-* [2021-07-05 회의록](https://github.com/woowacourse-teams/2021-pick-git/wiki/2021-07-05-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-* [2021-07-04 회의록](https://github.com/woowacourse-teams/2021-pick-git/wiki/2021-07-04-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-* [2021-07-02 회의록](https://github.com/woowacourse-teams/2021-pick-git/wiki/2021-07-02-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-* [2021-06-30 회의록](https://github.com/woowacourse-teams/2021-pick-git/wiki/2021-06-30-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [2021-08-16](https://github.com/woowacourse-teams/2021-pick-git/wiki/2021-08-16-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [2021-08-03](https://github.com/woowacourse-teams/2021-pick-git/wiki/2021-08-03-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [2021-07-29](https://github.com/woowacourse-teams/2021-pick-git/wiki/2021-07-29-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [2021-07-25](https://github.com/woowacourse-teams/2021-pick-git/wiki/2021-07-25-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [2021-07-20](https://github.com/woowacourse-teams/2021-pick-git/wiki/2021-07-20-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [2021-07-19](https://github.com/woowacourse-teams/2021-pick-git/wiki/2021-07-19-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [2021-07-12](https://github.com/woowacourse-teams/2021-pick-git/wiki/2021-07-12-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [2021-07-05](https://github.com/woowacourse-teams/2021-pick-git/wiki/2021-07-05-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [2021-07-04](https://github.com/woowacourse-teams/2021-pick-git/wiki/2021-07-04-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [2021-07-02](https://github.com/woowacourse-teams/2021-pick-git/wiki/2021-07-02-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [2021-06-30](https://github.com/woowacourse-teams/2021-pick-git/wiki/2021-06-30-%ED%9A%8C%EC%9D%98%EB%A1%9D)
