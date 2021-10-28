@@ -9,6 +9,10 @@
 
 <br/>
 
+- [데모데이 소개 사이트](https://sites.google.com/woowahan.com/wooteco-demo-3rd/%EA%B9%83-%EB%93%A4%EB%8B%A4?authuser=0)
+
+<br/>
+
 ## 프로젝트 중점 사항
 
 * [Frontend Part](https://github.com/woowacourse-teams/2021-pick-git/wiki/FE-%EC%A4%91%EC%A0%90-%EC%82%AC%ED%95%AD)
